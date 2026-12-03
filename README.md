@@ -14,13 +14,14 @@ Trabalho com operação de rede FTTH e atendimento, e escrevo as ferramentas que
 | [painel-clientes-offline](https://github.com/PauloVsantana/painel-clientes-offline) | Fila de clientes offline para a central, com travas e ranking de operadores | Python · Dash · SQLite |
 | [dashboard-churn-isp](https://github.com/PauloVsantana/dashboard-churn-isp) | Churn, ativações e crescimento da base, com API JSON | Python · Dash · Plotly · pandas |
 | [escala-operadores](https://github.com/PauloVsantana/escala-operadores) | Escala de domingos e feriados com folgas compensatórias | Python · Flask · SQLite |
+| [gestao-loja](https://github.com/PauloVsantana/gestao-loja) | Gestão para pequenas empresas: estoque, vendas, pré-datados, recibo em PDF e fechamento | Python · Flask · SQLite |
 | [painel-estudos-concursos](https://github.com/PauloVsantana/painel-estudos-concursos) | Plano de estudos, concursos abertos e simulados no Telegram | Python (biblioteca padrão) |
 
 Todos rodam em **modo demonstração** com dados fictícios: dá para clonar e testar sem acesso a nenhum sistema.
 
 ### Ferramentas
 
-`Python` `TypeScript` `Next.js` `React` `Dash` `Flask` `pandas` `MySQL` `SQLite` `Telegram Bot API` `MikroTik RouterOS` `IXC Provedor` `SmartOLT` `Zabbix` `Grafana`
+`Python` `TypeScript` `Next.js` `React` `Dash` `Flask` `SQLAlchemy` `pandas` `MySQL` `SQLite` `Telegram Bot API` `MikroTik RouterOS` `IXC Provedor` `SmartOLT` `Zabbix` `Grafana`
 
 ### Contato
 
